@@ -1,0 +1,18 @@
+# Secrets & local env
+.env
+*.env.local
+
+# Runtime session data & logs
+data/
+logs/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
